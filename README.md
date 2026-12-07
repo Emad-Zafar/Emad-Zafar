@@ -1,6 +1,6 @@
 # Emad Zafar | DevOps & Cloud Engineer
 
-**I help small software teams cut their AWS bill, automate deployments, and see problems before their customers do.**
+**I help software teams cut their AWS bill, automate deployments, architect secure cloud native infrastructures and see problems before their customers do.**
 
 Terraform · AWS · CI/CD · Observability (Prometheus, Grafana, Loki, Tempo)
 
